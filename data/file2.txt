@@ -1,0 +1,1 @@
+Jarvis AI was recently upgraded to include a voice assistant and image understanding module. It can now interpret charts, summarize visual data, and dynamically update its database with new information.

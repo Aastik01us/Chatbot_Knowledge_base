@@ -1,0 +1,1 @@
+Jarvis AI is a smart assistant developed by Aastik Sonkar. It can answer technical questions, generate reports, and assist with AI-based automation tasks. Jarvis AI uses OpenAI embeddings for understanding and LangChain for knowledge retrieval.
